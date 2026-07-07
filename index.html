@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamil Nadu Wedding Invitation | Akashkumar & Devadharshini</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- iOS Icons -->
+    <link rel="apple-touch-icon" href="assets/logo.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Tamilnadu Wedding">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0a0a0a">
+    
+    <!-- Icons for PWA -->
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    
+    <!-- External Dependencies -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;700&family=Cinzel:wght@400;700&family=Alex+Brush&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0a0a0a;
+            color: #fff;
+            overflow-x: hidden;
+            touch-action: pan-y;
+        }
+
+        /* PWA Install Dialog */
+        .pwa-dialog {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.85);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .pwa-dialog-content {
+            background: linear-gradient(135deg, rgba(20, 20, 20, 0.95), rgba(40, 40, 40, 0.95));
+            border: 2px solid #ffd700;
+            border-radius: 15px;
+            padding: 30px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.3);
+            animation: dialogAppear 0.5s ease-out;
+        }
+
+        @keyframes dialogAppear {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .pwa-dialog h3 {
+            font-family: 'Cinzel', serif;
+            color: #ffd700;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .pwa-dialog p {
+            margin-bottom: 25px;
+            line-height: 1.6;
+            color: #fff;
+        }
+
+        .pwa-dialog-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .pwa-dialog-btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            min-width: 100px;
+        }
+
+        .install-btn {
+            background-color: #ffd700;
+            color: #000;
+        }
+
+        .install-btn:hover {
+            background-color: #ffed4e;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+        }
+
+        .cancel-btn {
+            background-color: transparent;
+            color: #ffd700;
+            border: 2px solid #ffd700;
+        }
+
+        .cancel-btn:hover {
+            background-color: rgba(255, 215, 0, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* Main container with background image */
+        .main-container {
+            width: 100%;
+            position: relative;
+            background-image: url('./assets/img3.jpg');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* Overlay to improve text readability */
+        .content-overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            z-index: 5;
+        }
+
+        /* Audio container */
+        .audio-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .audio-icon-wrapper {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255, 215, 0, 0.9);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.5s ease;
+            opacity: 0;
+            transform: scale(0);
+        }
+
+        .audio-icon-wrapper:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .audio-icon-wrapper i {
+            font-size: 24px;
+            color: #000;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 215, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0); }
+        }
+
+        /* Flower petals container */
+        .petals-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+            overflow: hidden;
+        }
+
+        .petal {
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            background-image: url('./assets/golden leaf.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0.7;
+            top: -50px;
+            z-index: 2;
+        }
+
+        /* Lantern animation container */
+        .lantern-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .lantern {
+            position: absolute;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Confetti container */
+        .confetti-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 100;
+            overflow: hidden;
+            display: none;
+        }
+
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 20px;
+            background-color: #ffd700;
+            opacity: 0.9;
+            bottom: 0;
+            z-index: 100;
+        }
+
+        .confetti:nth-child(odd) {
+            background-color: #ff6b6b;
+        }
+
+        .confetti:nth-child(even) {
+            background-color: #4ecdc4;
+        }
+
+        /* Section styling - Mobile optimized margins */
+        section {
+            position: relative;
+            z-index: 10;
+            padding: 40px 15px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        /* Section specific background images - moved to media queries */
+        .invitation-section {
+            padding-top: 60px;
+            
+        }
+
+        .route-section {
+            min-height: 60vh;
+        }
+
+        .message-section {
+        }
+
+        .gallery-section {
+        }
+
+        .countdown-section {
+            min-height: 70vh;
+            padding: 30px 15px;
+        }
+
+        .footer-section {
+            min-height: 40vh;
+            padding: 15px 20px;
+        }
+
+        /* Typography */
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            margin-bottom: 15px;
+            color: #ffd700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #ffd700;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 2px;
+            background-color: #ffd700;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #ffd700;
+        }
+
+        h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            color: #ffd700;
+        }
+
+        .couple-names {
+            font-family: 'Alex Brush', cursive;
+            font-size: 4rem;
+            color: #ffd700;
+            margin: 15px 0;
+            line-height: 1.2;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+        }
+
+        .divider {
+            width: 120px;
+            height: 2px;
+            background-color: #ffd700;
+            margin: 20px auto;
+            position: relative;
+        }
+
+        .divider:before, .divider:after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #ffd700;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .divider:before {
+            left: -15px;
+        }
+
+        .divider:after {
+            right: -15px;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto 15px;
+        }
+
+        .invitation-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            max-width: 700px;
+            margin: 20px auto;
+            color: #fff;
+        }
+
+        /* Events section */
+        .events-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+            max-width: 1200px;
+        }
+
+        .event-card {
+            width: 280px;
+            position: relative;
+        }
+
+        .frame-container {
+            position: relative;
+            width: 100%;
+            height: 380px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            overflow: visible;
+            z-index: 1;
+        }
+
+        .frame {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('./assets/frame.png');
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        .event-image {
+            width: 65%;
+            height: 65%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: 40%;
+            z-index: 2;
+        }
+
+        .event-1 .event-image {
+            background-image: url('./assets/event1.jpg');
+        }
+
+        .event-2 .event-image {
+            background-image: url('./assets/event2.jpg');
+        }
+
+        .event-3 .event-image {
+            background-image: url('./assets/reception.jpg');
+        }
+
+        .floral-overlay {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            z-index: 2;
+        }
+
+        .floral-top-left {
+            top: -8px;
+            left: -8px;
+            background-image: url('./assets/petal.png');
+        }
+
+        .floral-bottom-right {
+            bottom: -8px;
+            right: -8px;
+            background-image: url('./assets/petal.png');
+            transform: rotate(180deg);
+        }
+
+        .event-details {
+            margin-top: 10px;
+        }
+
+        .event-details p {
+            margin: 5px 0;
+            font-size: 0.9rem;
+        }
+
+        /* Route section */
+        .route-btn {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #ffd700;
+            color: #ffd700;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 50px;
+            margin-top: 20px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .route-btn:hover {
+            background-color: rgba(255, 215, 0, 0.4);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .route-btn i {
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+
+        /* Gallery section */
+        .carousel-container {
+            width: 100%;
+            max-width: 850px;
+            margin: 25px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+        }
+
+        .carousel-slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .carousel-slide {
+            min-width: 100%;
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .carousel-nav {
+            position: absolute;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+        }
+
+        .carousel-dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .carousel-dot.active {
+            background-color: #ffd700;
+        }
+
+        .carousel-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s;
+            z-index: 10;
+        }
+
+        .carousel-arrow:hover {
+            background-color: rgba(255, 215, 0, 0.8);
+        }
+
+        .carousel-arrow-left {
+            left: 15px;
+        }
+
+        .carousel-arrow-right {
+            right: 15px;
+        }
+
+        /* Countdown section - Mobile optimized */
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .countdown-box {
+            background-color: rgba(0, 0, 0, 0.6);
+            border: 2px solid #ffd700;
+            border-radius: 8px;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            flex: 1 0 auto;
+            max-width: 120px;
+        }
+
+        .countdown-value {
+            font-family: 'Cinzel', serif;
+            font-size: 2.2rem;
+            color: #ffd700;
+            line-height: 1;
+            letter-spacing: 1px;
+        }
+
+        .countdown-label {
+            font-size: 0.8rem;
+            margin-top: 5px;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Footer */
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .footer-link {
+            color: #ffd700;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .social-icon {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background-color: rgba(255, 215, 0, 0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffd700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-icon:hover {
+            background-color: rgba(255, 215, 0, 0.8);
+            color: #000;
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+        }
+
+        /* Install logo in footer */
+        .install-logo {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 50%;
+            border: 2px solid transparent;
+        }
+
+        .install-logo:hover {
+            transform: scale(1.1);
+            border-color: #ffd700;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+        }
+
+        /* Footer text styling for better mobile layout */
+        .footer-text {
+            font-size: 1rem;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* Responsive design */
+        @media (min-width: 768px) {
+            section {
+                padding: 60px 20px;
+            }
+
+            h1 {
+                font-size: 4.5rem;
+            }
+
+            h2 {
+                font-size: 3rem;
+            }
+
+            .couple-names {
+                font-size: 5.5rem;
+            }
+
+            .countdown-box {
+                width: 120px;
+                height: 120px;
+            }
+
+            .countdown-value {
+                font-size: 3rem;
+            }
+
+            .carousel-slide {
+                height: 450px;
+            }
+
+            .invitation-section {
+                padding-top: 480px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            section {
+                padding: 80px 30px;
+            }
+
+            h1 {
+                font-size: 5rem;
+            }
+
+            h2 {
+                font-size: 3.5rem;
+            }
+
+            .couple-names {
+                font-size: 6rem;
+            }
+
+            .countdown-box {
+                width: 140px;
+                height: 140px;
+            }
+
+            .countdown-value {
+                font-size: 3.5rem;
+            }
+
+            .carousel-slide {
+                height: 500px;
+            }
+
+            .invitation-section {
+                padding-top: 100px;
+            }
+        }
+
+        @media (max-width: 767px) {
+
+
+            .content-overlay {
+                background-color: rgba(0, 0, 0, 0.4);
+                width: 100%;
+                min-height: 100vh;
+                position: relative;
+                z-index: 0;
+            }
+
+            .countdown-container {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                padding-bottom: 10px;
+                justify-content: flex-start;
+                -webkit-overflow-scrolling: touch;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                min-width: 90%;
+            }
+
+            .countdown-box {
+                flex: 0 0 auto;
+                width: 20%;
+                height: 5%;
+                margin: 0 2px;
+            }
+
+            .countdown-value {
+                font-size: 1rem;
+            }
+
+            .countdown-label {
+                font-size: 0.5rem;
+            }
+
+            .events-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .event-card {
+                width: 100%;
+                max-width: 320px;
+            }
+
+            .audio-icon-wrapper {
+                width: 40px;
+                height: 40px;
+            }
+
+            .audio-icon-wrapper i {
+                font-size: 18px;
+            }
+
+            .audio-container {
+                bottom: 20px;
+                right: 15px;
+            }
+
+            .invitation-section .ceremony-title {
+                margin-top: 40%;
+            }
+
+            .frame-container {
+                position: relative;
+                width: 100%;
+                height: 380px;
+                margin-bottom: 15px;
+                border-radius: 5px;
+                overflow: visible;
+                z-index: 1;
+            }
+
+            .frame {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-image: url('./assets/frame.png');
+                background-size: contain;
+                background-position: center;
+                background-repeat: no-repeat;
+                z-index: 3;
+                pointer-events: none;
+            }
+
+            .event-image {
+                width: 65%;
+                height: 65%;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                border-radius: 40%;
+                z-index: 2;
+            }
+
+            /* Fix for footer text layout on mobile */
+            .footer-text {
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                flex-wrap: nowrap;
+            }
+
+            .footer-text img {
+                border-radius: 50%;
+                height: 30px;
+                width: 30px;
+                margin: 0 10px;
+                display: inline-block;
+            }
+
+            .footer-text span {
+                display: inline;
+                font-size: 0.9rem;
+                white-space: nowrap;
+            }
+        }
+
+        /* Desktop background images */
+        @media (min-width: 768px) {
+            .invitation-section {
+                background-image: url('./assets/img2.jpg');
+            }
+
+            .events-section {
+                background-image: url('./assets/img3.jpg');
+            }
+
+            .route-section {
+                background-image: url('./assets/img4.png');
+            }
+
+            .message-section {
+                background-image: url('./assets/img5.jpg');
+            }
+
+            .gallery-section {
+                background-image: url('./assets/img2.jpg');
+            }
+
+            .countdown-section {
+                background-image: url('./assets/img1.jpg');
+            }
+
+            .footer-section {
+                background-image: url('./assets/img1.jpg');
+            }
+        }
+
+        /* Mobile background images */
+        @media (max-width: 767px) {
+            .content-overlay {
+                background-color: rgba(0, 0, 0, 0.4);
+                width: 100%;
+                min-height: 100vh;
+                position: relative;
+                z-index: 0;
+            }
+
+            .invitation-section {
+                background-image: url('./assets/img2.jpg');
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+
+            .events-section {
+                background-image: url('./assets/img3.jpg');
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+
+            .route-section {
+                background-image: url('./assets/img4.png');
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+
+            .message-section {
+                background-image: url('./assets/img5.jpg');
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+
+            .gallery-section {
+                background-image: url('./assets/img5.jpg');
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+
+            .countdown-section {
+                background-image: url('./assets/img1.jpg');
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+
+            .footer-section {
+                background-image: url('./assets/img1.jpg');
+                background-color: rgba(0, 0, 0, 0.3);
+                padding: 30px 15px 40% 15px;
+            }
+
+            .hanging-images {
+                height: 32vh;
+            }
+
+            .hanging-image-large {
+                max-width: 14%;
+                max-height: 20vh;
+                transform: translateY(-150vh);
+                transition: transform 3s ease-in-out;
+            }
+
+            .hanging-image-medium {
+                max-width: 12%;
+                max-height: 18vh;
+                transform: translateY(-150vh);
+                transition: transform 3s ease-in-out;
+            }
+
+            .hanging-image-small {
+                max-width: 10%;
+                max-height: 16vh;
+                transform: translateY(-150vh);
+                transition: transform 3s ease-in-out;
+            }
+        }
+
+        /* Hide scrollbar for countdown on mobile */
+        .countdown-container::-webkit-scrollbar {
+            display: none;
+        }
+
+        .countdown-container {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Hanging Images */
+        .hanging-images {
+            height: 32vh;
+        }
+
+        .hanging-image-large {
+            max-width: 14%;
+            max-height: 20vh;
+            transform: translateY(-150vh);
+            transition: transform 3s ease-in-out;
+        }
+
+        .hanging-image-medium {
+            max-width: 12%;
+            max-height: 18vh;
+            transform: translateY(-150vh);
+            transition: transform 3s ease-in-out;
+        }
+
+        .hanging-image-small {
+            max-width: 10%;
+            max-height: 16vh;
+            transform: translateY(-150vh);
+            transition: transform 3s ease-in-out;
+        }
+
+        .hanging-images {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8vh;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            pointer-events: none;
+            z-index: 1001;
+            opacity: 1;
+            gap: 1vw;
+        }
+
+        .hanging-image {
+            width: 6vw;
+            height: 16vw;
+            position: relative;
+            top: 0;
+            object-fit: cover;
+            transform: translateY(-150vh);
+            transition: transform 3s ease-in-out;
+        }
+
+        /* Lamp Images */
+        .lamp-container {
+            position: fixed;
+            bottom: 7px;
+            left: 7px;
+            right: 7px;
+            height: 20%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            pointer-events: none;
+            z-index: 1002;
+        }
+
+        .lamp {
+            width: 80px;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 2s ease-in-out;
+        }
+
+        .lamp-left {
+            transform: translateX(-100vw);
+        }
+
+        .lamp-right {
+            transform: translateX(100vw);
+        }
+    </style>
+</head>
+<body>
+    <!-- PWA Install Dialog -->
+    <div class="pwa-dialog" id="pwaDialog">
+        <div class="pwa-dialog-content">
+            <h3>Install Wedding App</h3>
+            <p>Do you want to install the <strong>Tamilnadu Wedding</strong> app on your device?</p>
+            <p>This will allow you to access the wedding invitation offline and get a better experience.</p>
+            <div class="pwa-dialog-buttons">
+                <button class="pwa-dialog-btn install-btn" id="installButton">Install</button>
+                <button class="pwa-dialog-btn cancel-btn" id="cancelButton">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio player -->
+    <div class="audio-container">
+        <audio id="weddingSong" preload="metadata">
+            <source src="./assets/music.mp3" type="audio/mpeg">
+        </audio>
+        <div class="audio-icon-wrapper" id="audioIcon">
+            <i class="bi bi-play-fill"></i>
+        </div>
+    </div>
+
+    <!-- Flower petals container -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <!-- Lantern container for floating animation -->
+    <div class="lantern-container" id="lanternContainer"></div>
+
+    <!-- Confetti container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <!-- Main content container -->
+    <div class="main-container">
+        <div class="content-overlay">
+            <!-- Hanging Images -->
+            <div class="hanging-images">
+                <img src="./assets/hanging-dia.png" alt="Hanging Dia" class="hanging-image-large">
+                <img src="./assets/hanging-dia.png" alt="Hanging Dia" class="hanging-image-medium" >
+                <img src="./assets/hanging-dia.png" alt="Hanging Dia" class="hanging-image-small">
+                <img src="./assets/hanging-dia.png" alt="Hanging Dia" class="hanging-image-small">
+                <img src="./assets/hanging-dia.png" alt="Hanging Dia" class="hanging-image-medium">
+                <img src="./assets/hanging-dia.png" alt="Hanging Dia" class="hanging-image-large">
+            </div>
+
+            <!-- Lamp Images -->
+            <div class="lamp-container">
+                <img src="./assets/lamp.png" alt="Lamp" class="lamp lamp-left">
+                <img src="./assets/lamp.png" alt="Lamp" class="lamp lamp-right">
+            </div>
+            <!-- Invitation Section -->
+            <section class="invitation-section" id="invitation">
+                <h1 data-aos="fade-down" data-aos-duration="1000" class="ceremony-title" id="installLogo">Wedding Invitation</h1>
+                <div class="divider" data-aos="zoom-in" data-aos-delay="300"></div>
+                <p class="invitation-text" data-aos="fade-up" data-aos-delay="500">
+                    With hearts full of joy, we cordially invite you to witness the sacred union of
+                </p>
+                <div class="couple-names" data-aos="zoom-in" data-aos-delay="700" >
+                    Deva<br>&<br>Devadharshini
+                </div>
+                <p class="invitation-text" data-aos="fade-up" data-aos-delay="900">
+                    as they begin their lifelong journey together
+                </p>
+                <p data-aos="fade-up" data-aos-delay="1100">Thursday, 23rd August 2026</p>
+                <p data-aos="fade-up" data-aos-delay="1300">Kovai Catholica Devangar Trust, Karumathampatti</p>
+            </section>
+
+            <!-- Events Section -->
+            <section class="events-section" id="events" >
+                <h2 data-aos="fade-down">Wedding Events</h2>
+                <div class="events-container">
+
+                    <!-- Event 3 -->
+                    <div class="event-card event-3" data-aos="flip-left" data-aos-delay="600">
+                        <div class="frame-container">
+                            <div class="frame"></div>
+                            <div class="event-image"></div>
+                        </div>
+                        <div class="event-details">
+                            <h3>Reception</h3>
+                            <p>Saturday, 22nd August 2026</p>
+                            <p>6:00 PM onwards</p>
+                            <!-- <p>T.R.Subbaraj Marriage Hall</p> -->
+                        </div>
+                    </div>
+
+                    <!-- Event 1 -->
+                    <div class="event-card event-1" data-aos="flip-left" data-aos-delay="200">
+                        <div class="frame-container">
+                            <div class="frame"></div>
+                            <div class="event-image"></div>
+                        </div>
+                        <div class="event-details">
+                            <h3>Groom's Welcome</h3>
+                            <p>Sunday, 23rd August 2026</p>
+                            <p>5:00 PM onwards</p>
+                            <!-- <p>T.R.Subbaraj Marriage Hall</p> -->
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="event-card event-2" data-aos="flip-right" data-aos-delay="400">
+                        <div class="frame-container">
+                            <div class="frame"></div>
+                            <div class="event-image"></div>
+                        </div>
+                        <div class="event-details">
+                            <h3>Wedding Ceremony</h3>
+                            <p>Sunday, 23rd August 2026</p>
+                            <p>7:31AM to 9:00AM onwards</p>
+                            <!-- <p>Subramania Swami Temple, Karumathampatti</p> -->
+                        </div>
+                    </div>
+
+
+                </div>
+            </section>
+
+            <!-- Route Section -->
+            <section class="route-section" id="route" >
+                <h2 data-aos="fade-down">Celebration Venue</h2>
+                <p data-aos="fade-up" data-aos-delay="200">Join us at the T.R.Subbaraj Marriage Hall, Pudur for our special day</p>
+                <a href="https://goo.gl/maps/rUetQW6EAv7bHYoAA" target="_blank" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="./assets/map-icon.png" alt="map-icon" style="height: 30%; width: 30%;">
+                </a>
+                <p data-aos="fade-up" data-aos-delay="200">See the route on Google Maps</p>
+            </section>
+
+            <!-- Message Section -->
+            <section class="message-section" id="message">
+                <h2 data-aos="fade-down">Message from the Couple</h2>
+                <p data-aos="fade-up" data-aos-delay="200">Dear Family and Friends,</p>
+                <p data-aos="fade-up" data-aos-delay="300">We are overjoyed to invite you to celebrate our wedding day with us. As we begin this beautiful journey together, we feel blessed to have you in our lives. Your presence will make our celebration complete and fill our hearts with happiness.</p>
+                <p data-aos="fade-up" data-aos-delay="400">We look forward to sharing this special moment with you, surrounded by love, laughter, and the warmth of our dear ones. Join us as we exchange vows and promise to cherish each other for a lifetime.</p>
+                <p data-aos="fade-up" data-aos-delay="500">With all our love,</p>
+                <h3 data-aos="zoom-in" data-aos-delay="600">Akashkumar & Devadharshini</h3>
+            </section>
+
+            <!-- Gallery Section -->
+            <section class="gallery-section" id="gallery">
+                <h2 data-aos="fade-down">Our Pre-Wedding Moments</h2>
+                <div class="carousel-container" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="carousel-slides">
+                        <div class="carousel-slide" style="background-image: url('./assets/engagement1.jpeg');"></div>
+                        <div class="carousel-slide" style="background-image: url('./assets/engagement2.jpeg');"></div>
+                        <div class="carousel-slide" style="background-image: url('./assets/engagement3.jpeg');"></div>
+                        <div class="carousel-slide" style="background-image: url('./assets/engagement4.jpeg');"></div>
+                        <div class="carousel-slide" style="background-image: url('./assets/engagement5.jpeg');"></div>
+                        <div class="carousel-slide" style="background-image: url('./assets/engagement6.jpeg');"></div>
+                    </div>
+                    <button class="carousel-arrow carousel-arrow-left">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-arrow carousel-arrow-right">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="carousel-nav">
+                        <div class="carousel-dots">
+                            <div class="carousel-dot active" data-slide="0"></div>
+                            <div class="carousel-dot" data-slide="1"></div>
+                            <div class="carousel-dot" data-slide="2"></div>
+                            <div class="carousel-dot" data-slide="3"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Countdown Section -->
+            <section class="countdown-section" id="countdown">
+                <h2 data-aos="fade-down">The Countdown Begins</h2>
+                <div class="countdown-container">
+                    <div class="countdown-box" data-aos="flip-up" data-aos-delay="200">
+                        <div class="countdown-value" id="days">00</div>
+                        <div class="countdown-label">Days</div>
+                    </div>
+                    <div class="countdown-box" data-aos="flip-up" data-aos-delay="300">
+                        <div class="countdown-value" id="hours">00</div>
+                        <div class="countdown-label">Hours</div>
+                    </div>
+                    <div class="countdown-box" data-aos="flip-up" data-aos-delay="400">
+                        <div class="countdown-value" id="minutes">00</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-box" data-aos="flip-up" data-aos-delay="500">
+                        <div class="countdown-value" id="seconds">00</div>
+                        <div class="countdown-label">Seconds</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <section class="footer-section">
+                <div class="footer-content">
+                    <h3 data-aos="fade-down">Akashkumar & Devadharshini</h3>
+                    <div class="footer-links">
+                        <a href="#invitation" class="footer-link" data-aos="fade-up" data-aos-delay="100">Invitation</a>
+                        <a href="#events" class="footer-link" data-aos="fade-up" data-aos-delay="200">Events</a>
+                        <a href="#gallery" class="footer-link" data-aos="fade-up" data-aos-delay="300">Gallery</a>
+                        <a href="#message" class="footer-link" data-aos="fade-up" data-aos-delay="500">Message</a>
+                    </div>
+                    <!-- <div class="social-icons">
+                        <a href="#" class="social-icon" data-aos="zoom-in" data-aos-delay="100"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" data-aos="zoom-in" data-aos-delay="200"><i class="fas fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-envelope"></i></a>
+                    </div> -->
+                    <div class="copyright" data-aos="fade-down" data-aos-delay="400" style="display: flex; align-items: center; flex-direction: column;">
+                        <p data-aos="fade-down" data-aos-delay="400">© 2026 Akashkumar & Devadharshini Wedding Celebration. All rights reserved.</p>
+                        <p>Designed with love for our special day</p>
+                        <!-- <div class="footer-text">
+                            <img src="https://res.cloudinary.com/dkla3wpga/image/upload/v1769528682/logo_silzy5.png" style="border-radius: 50%; height: 30px; width: 30px; display: inline; margin: auto 10px;" class="install-logo" id="installLogo" title="Double-click to install app"/>
+                            <span>Developed By Brahma Web Invitations.</span>
+                        </div> -->
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Inline Service Worker Registration and PWA Code -->
+    <script>
+        // Manifest content (created inline since we can't create separate files)
+        const manifest = {
+            "name": "Tamilnadu Wedding",
+            "short_name": "TamilWedding",
+            "description": "Tamil Nadu Wedding Invitation for Akashkumar & Devadharshini",
+            "start_url": "./",
+            "display": "standalone",
+            "background_color": "#0a0a0a",
+            "theme_color": "#0a0a0a",
+            "orientation": "portrait",
+            "icons": [
+                {
+                    "src": "https://res.cloudinary.com/dkla3wpga/image/upload/v1769528682/logo_silzy5.png",
+                    "sizes": "192x192",
+                    "type": "image/png",
+                    "purpose": "any maskable"
+                },
+                {
+                    "src": "https://res.cloudinary.com/dkla3wpga/image/upload/v1769528682/logo_silzy5.png",
+                    "sizes": "512x512",
+                    "type": "image/png",
+                    "purpose": "any maskable"
+                }
+            ],
+            "categories": ["lifestyle", "events"],
+            "prefer_related_applications": false
+        };
+
+        // Create manifest dynamically
+        function createManifest() {
+            const manifestElement = document.querySelector('link[rel="manifest"]');
+            if (manifestElement) {
+                const blob = new Blob([JSON.stringify(manifest, null, 2)], {type: 'application/json'});
+                const url = URL.createObjectURL(blob);
+                manifestElement.href = url;
+            }
+        }
+
+        // Register Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                const swUrl = './sw.js';
+                
+                // Create service worker inline
+                const swContent = `
+                    const CACHE_NAME = 'tamil-wedding-v1';
+                    const urlsToCache = [
+                        './',
+                        './index.html',
+                        'https://res.cloudinary.com/dkla3wpga/image/upload/v1769528682/logo_silzy5.png',
+                        './assets/img1.jpg',
+                        './assets/img2.jpg',
+                        './assets/img3.jpg',
+                        './assets/img4.png',
+                        './assets/img5.jpg',
+                        './assets/event1.jpg',
+                        './assets/event2.jpg',
+                        './assets/event3.jpg',
+                        './assets/event-frame.png',
+                        './assets/frame.png',
+                        './assets/golden leaf.png',
+                        './assets/hanging-dia.png',
+                        './assets/lamp.png',
+                        './assets/map-icon.png',
+                        './assets/petal.png',
+                        './assets/music.mp3',
+                        'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css',
+                        'https://unpkg.com/aos@2.3.1/dist/aos.css',
+                        'https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;700&family=Cinzel:wght@400;700&family=Alex+Brush&family=Montserrat:wght@300;400;500&display=swap',
+                        'https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css',
+                        'https://unpkg.com/aos@2.3.1/dist/aos.js'
+                    ];
+
+                    self.addEventListener('install', event => {
+                        event.waitUntil(
+                            caches.open(CACHE_NAME)
+                                .then(cache => {
+                                    return cache.addAll(urlsToCache);
+                                })
+                        );
+                    });
+
+                    self.addEventListener('fetch', event => {
+                        event.respondWith(
+                            caches.match(event.request)
+                                .then(response => {
+                                    if (response) {
+                                        return response;
+                                    }
+                                    return fetch(event.request);
+                                })
+                        );
+                    });
+
+                    self.addEventListener('activate', event => {
+                        const cacheWhitelist = [CACHE_NAME];
+                        event.waitUntil(
+                            caches.keys().then(cacheNames => {
+                                return Promise.all(
+                                    cacheNames.map(cacheName => {
+                                        if (cacheWhitelist.indexOf(cacheName) === -1) {
+                                            return caches.delete(cacheName);
+                                        }
+                                    })
+                                );
+                            })
+                        );
+                    });
+                `;
+
+                // Create service worker blob and register it
+                const blob = new Blob([swContent], {type: 'application/javascript'});
+                const swBlobUrl = URL.createObjectURL(blob);
+
+                navigator.serviceWorker.register(swBlobUrl)
+                    .then(registration => {
+                        console.log('Service Worker registered with scope:', registration.scope);
+                    })
+                    .catch(error => {
+                        console.log('Service Worker registration failed:', error);
+                    });
+            });
+        }
+
+        // PWA Installation Logic
+        let deferredPrompt;
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+        });
+
+        // Install dialog functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            createManifest();
+            
+            const pwaDialog = document.getElementById('pwaDialog');
+            const installButton = document.getElementById('installButton');
+            const cancelButton = document.getElementById('cancelButton');
+            const installLogo = document.getElementById('installLogo');
+            let clickCount = 0;
+            let clickTimer;
+
+            // Double click on logo to show install dialog
+            installLogo.addEventListener('click', function() {
+                clickCount++;
+                
+                if (clickCount === 1) {
+                    clickTimer = setTimeout(() => {
+                        clickCount = 0;
+                    }, 300);
+                } else if (clickCount === 2) {
+                    clearTimeout(clickTimer);
+                    showInstallDialog();
+                    clickCount = 0;
+                }
+            });
+
+            // Show install dialog
+            function showInstallDialog() {
+                pwaDialog.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+
+            // Hide install dialog
+            function hideInstallDialog() {
+                pwaDialog.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+
+            // Install button click
+            installButton.addEventListener('click', async () => {
+                hideInstallDialog();
+                
+                if (deferredPrompt) {
+                    deferredPrompt.prompt();
+                    const { outcome } = await deferredPrompt.userChoice;
+                    
+                    if (outcome === 'accepted') {
+                        console.log('User accepted the install prompt');
+                        
+                        // Show success message
+                        alert('Tamilnadu Wedding app is being installed on your device!');
+                    }
+                    deferredPrompt = null;
+                } else {
+                    // Fallback for browsers that don't support beforeinstallprompt
+                    alert('To install this app, look for the "Add to Home Screen" option in your browser menu.');
+                }
+            });
+
+            // Cancel button click
+            cancelButton.addEventListener('click', hideInstallDialog);
+
+            // Close dialog when clicking outside
+            pwaDialog.addEventListener('click', (e) => {
+                if (e.target === pwaDialog) {
+                    hideInstallDialog();
+                }
+            });
+        });
+    </script>
+
+    <!-- Original JavaScript for animations and functionality -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS (Animate on Scroll)
+        AOS.init({
+            duration: 1000,
+            once: false,
+            offset: 100,
+            delay: 100
+        });
+
+        // Audio functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const audio = document.getElementById('weddingSong');
+            const audioIcon = document.getElementById('audioIcon');
+            let isPlaying = false;
+            
+            // Show audio icon after a delay with animation
+            setTimeout(() => {
+                audioIcon.style.opacity = '1';
+                audioIcon.style.transform = 'scale(1)';
+            }, 6000);
+
+            // Animate hanging images - separate animations for each class
+            setTimeout(() => {
+                const hangingImagesLarge = document.querySelectorAll('.hanging-image-large');
+                hangingImagesLarge.forEach(img => {
+                    img.style.transform = 'translateY(0)';
+                });
+            }, 100);
+
+            setTimeout(() => {
+                const hangingImagesMedium = document.querySelectorAll('.hanging-image-medium');
+                hangingImagesMedium.forEach(img => {
+                    img.style.transform = 'translateY(0)';
+                });
+            }, 500);
+
+            setTimeout(() => {
+                const hangingImagesSmall = document.querySelectorAll('.hanging-image-small');
+                hangingImagesSmall.forEach(img => {
+                    img.style.transform = 'translateY(0)';
+                });
+            }, 1200);
+
+            // Animate lamps
+            setTimeout(() => {
+                const lampLeft = document.querySelector('.lamp-left');
+                const lampRight = document.querySelector('.lamp-right');
+                lampLeft.style.transform = 'translateX(0)';
+                lampRight.style.transform = 'translateX(0)';
+            }, 2800);
+            
+            // AUTOPLAY AUDIO ON PAGE LOAD
+            // Attempt to autoplay audio immediately on page load
+            function autoplayAudio() {
+                if (audio) {
+                    audio.volume = 0.5;
+                    audio.loop = true;
+                    
+                    // Try to play audio
+                    const playPromise = audio.play();
+                    
+                    if (playPromise !== undefined) {
+                        playPromise.then(() => {
+                            // Successfully started playing
+                            console.log('Audio autoplay successful');
+                            isPlaying = true;
+                            audioIcon.innerHTML = '<i class="bi bi-pause-fill"></i>';
+                            audioIcon.style.animation = 'none';
+                            
+                            // Loop audio 50 times
+                            let playCount = 0;
+                            audio.addEventListener('ended', function() {
+                                playCount++;
+                                if (playCount < 50) {
+                                    audio.currentTime = 0;
+                                    audio.play();
+                                } else {
+                                    audioIcon.style.display = 'none';
+                                }
+                            });
+                        }).catch(error => {
+                            // Autoplay was prevented
+                            console.log('Autoplay prevented:', error);
+                            
+                            // Show audio icon with play button
+                            audioIcon.innerHTML = '<i class="bi bi-play-fill"></i>';
+                            audioIcon.style.animation = 'pulse 2s infinite';
+                            
+                            // Fallback: Try to play on first user interaction
+                            const playOnInteraction = () => {
+                                audio.play().then(() => {
+                                    console.log('Audio started on user interaction');
+                                    isPlaying = true;
+                                    audioIcon.innerHTML = '<i class="bi bi-pause-fill"></i>';
+                                    audioIcon.style.animation = 'none';
+                                    
+                                    // Remove event listeners after successful play
+                                    document.removeEventListener('click', playOnInteraction);
+                                    document.removeEventListener('touchstart', playOnInteraction);
+                                }).catch(e => {
+                                    console.log('Failed to play even on interaction:', e);
+                                });
+                            };
+                            
+                            // Add event listeners for user interaction
+                            document.addEventListener('click', playOnInteraction, { once: true });
+                            document.addEventListener('touchstart', playOnInteraction, { once: true });
+                        });
+                    }
+                }
+            }
+            
+            // Try to autoplay when DOM is ready
+            autoplayAudio();
+            
+            // Toggle audio play/pause on icon click
+            audioIcon.addEventListener('click', function() {
+                if (isPlaying) {
+                    audio.pause();
+                    audioIcon.innerHTML = '<i class="bi bi-disc"></i>';
+                    audioIcon.style.animation = 'pulse 2s infinite';
+                } else {
+                    audio.play().then(() => {
+                        audioIcon.innerHTML = '<i class="bi bi-pause-fill"></i>';
+                        audioIcon.style.animation = 'none';
+                    }).catch(e => {
+                        console.log("Audio play failed:", e);
+                        audioIcon.innerHTML = '<i class="bi bi-play-fill"></i>';
+                    });
+                }
+                isPlaying = !isPlaying;
+            });
+
+            // Flower petals animation
+            const petalsContainer = document.getElementById('petalsContainer');
+            let petalCount = 0;
+            const maxPetals = 8;
+            
+            function createPetal() {
+                if (petalCount >= maxPetals) return;
+                
+                petalCount++;
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                
+                // Random properties for each petal
+                const size = Math.random() * 20 + 15;
+                const startX = Math.random() * 100;
+                const rotation = Math.random() * 360;
+                const duration = Math.random() * 10 + 15;
+                const delay = Math.random() * 5;
+                const opacity = Math.random() * 0.5 + 0.3;
+                
+                // Set petal styles
+                petal.style.width = `${size}px`;
+                petal.style.height = `${size}px`;
+                petal.style.left = `${startX}%`;
+                petal.style.transform = `rotate(${rotation}deg)`;
+                petal.style.opacity = opacity;
+                petal.style.filter = 'brightness(1.5)';
+                
+                petalsContainer.appendChild(petal);
+                
+                // Animate petal falling
+                setTimeout(() => {
+                    petal.style.transition = `all ${duration}s linear`;
+                    petal.style.top = `100vh`;
+                    petal.style.left = `${startX + (Math.random() * 30 - 15)}%`;
+                    petal.style.transform = `rotate(${rotation + 1080}deg)`;
+                    
+                    // Remove petal after animation and create new one
+                    setTimeout(() => {
+                        petal.remove();
+                        petalCount--;
+                        createPetal();
+                    }, duration * 1000);
+                }, delay * 1000);
+            }
+            
+            // Start with 5 petals
+            for (let i = 0; i < 5; i++) {
+                setTimeout(createPetal, i * 1000);
+            }
+            
+            // Lantern animation
+            const lanternContainer = document.getElementById('lanternContainer');
+            const lanternCount = 15;
+            
+            // Lantern image URLs
+            const lanternImages = [];
+            
+            // Create lanterns
+            for (let i = 0; i < lanternCount; i++) {
+                const lantern = document.createElement('div');
+                lantern.className = 'lantern';
+                
+                // Random properties for each lantern
+                const size = Math.random() * 80 + 40;
+                const startX = Math.random() * 100;
+                const endX = Math.random() * 80 + 10;
+                const rotation = Math.random() * 360;
+                const opacity = Math.random() * 0.7 + 0.3;
+                const duration = Math.random() * 3 + 4;
+                const delay = Math.random() * 2;
+                const parallaxSpeed = Math.random() * 0.5 + 0.1;
+                
+                // Set lantern styles
+                lantern.style.width = `${size}px`;
+                lantern.style.height = `${size}px`;
+                lantern.style.left = `${startX}%`;
+                lantern.style.transform = `rotate(${rotation}deg)`;
+                lantern.style.opacity = opacity;
+                
+                // Store parallax speed as data attribute
+                lantern.dataset.parallaxSpeed = parallaxSpeed;
+                
+                lanternContainer.appendChild(lantern);
+                
+                // Animate lantern flying up
+                setTimeout(() => {
+                    lantern.style.transition = `all ${duration}s ease-in-out`;
+                    lantern.style.left = `${endX}%`;
+                    lantern.style.top = `${Math.random() * 70 + 10}%`;
+                    lantern.style.opacity = opacity;
+                    
+                    // Add gentle floating animation
+                    setInterval(() => {
+                        lantern.style.transform = `rotate(${rotation}deg) translateY(${Math.sin(Date.now()/1000) * 10}px)`;
+                    }, 50);
+                }, delay * 1000);
+            }
+            
+            // Parallax effect on scroll
+            window.addEventListener('scroll', function() {
+                const scrollY = window.scrollY;
+                const lanterns = document.querySelectorAll('.lantern');
+                
+                lanterns.forEach(lantern => {
+                    const speed = parseFloat(lantern.dataset.parallaxSpeed);
+                    const yPos = -(scrollY * speed);
+                    lantern.style.transform = `translateY(${yPos}px) rotate(${Math.random() * 360}deg)`;
+                });
+            });
+            
+            // Carousel functionality
+            const carouselSlides = document.querySelector('.carousel-slides');
+            const carouselDots = document.querySelectorAll('.carousel-dot');
+            const prevBtn = document.querySelector('.carousel-arrow-left');
+            const nextBtn = document.querySelector('.carousel-arrow-right');
+            let currentSlide = 0;
+            const totalSlides = document.querySelectorAll('.carousel-slide').length;
+            
+            // Update carousel position
+            function updateCarousel() {
+                carouselSlides.style.transform = `translateX(-${currentSlide * 100}%)`;
+                
+                // Update dots
+                carouselDots.forEach((dot, index) => {
+                    if (index === currentSlide) {
+                        dot.classList.add('active');
+                    } else {
+                        dot.classList.remove('active');
+                    }
+                });
+            }
+            
+            // Next slide
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                updateCarousel();
+            }
+            
+            // Previous slide
+            function prevSlide() {
+                currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                updateCarousel();
+            }
+            
+            // Event listeners for carousel
+            nextBtn.addEventListener('click', nextSlide);
+            prevBtn.addEventListener('click', prevSlide);
+            
+            // Dot click events
+            carouselDots.forEach(dot => {
+                dot.addEventListener('click', function() {
+                    currentSlide = parseInt(this.dataset.slide);
+                    updateCarousel();
+                });
+            });
+            
+            // Auto slide every 5 seconds
+            setInterval(nextSlide, 5000);
+            
+            // Countdown timer with seconds
+            const weddingDate = new Date('August 23, 2026 10:30:00').getTime();
+            let countdownFinished = false;
+            
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const timeLeft = weddingDate - now;
+                
+                // If countdown finished
+                if (timeLeft < 0 && !countdownFinished) {
+                    countdownFinished = true;
+                    // Trigger confetti animation 3 times
+                    triggerConfetti();
+                    setTimeout(triggerConfetti, 1500);
+                    setTimeout(triggerConfetti, 3000);
+
+                    // After 5 seconds, start petals animation
+                    setTimeout(() => {
+                        for (let i = 0; i < 5; i++) {
+                            setTimeout(createPetal, i * 500);
+                        }
+                    }, 5000);
+
+                    return;
+                }
+                
+                // Calculate days, hours, minutes, seconds
+                const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+                
+                // Update display - ensure no negative values
+                document.getElementById('days').textContent = Math.max(0, days).toString().padStart(2, '0');
+                document.getElementById('hours').textContent = Math.max(0, hours).toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = Math.max(0, minutes).toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = Math.max(0, seconds).toString().padStart(2, '0');
+            }
+            
+            // Confetti animation function
+            function triggerConfetti() {
+                const confettiContainer = document.getElementById('confettiContainer');
+                confettiContainer.style.display = 'block';
+                
+                // Create confetti from left side
+                for (let i = 0; i < 50; i++) {
+                    createConfettiPiece(10, i * 20);
+                }
+                
+                // Create confetti from right side
+                for (let i = 0; i < 50; i++) {
+                    createConfettiPiece(90, i * 20);
+                }
+                
+                // Hide confetti after animation
+                setTimeout(() => {
+                    confettiContainer.style.display = 'none';
+                    // Clear all confetti pieces
+                    confettiContainer.innerHTML = '';
+                }, 3000);
+            }
+            
+            function createConfettiPiece(startX, delay) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    
+                    // Random properties
+                    const width = Math.random() * 10 + 5;
+                    const height = Math.random() * 15 + 10;
+                    const rotation = Math.random() * 360;
+                    const xPos = startX + (Math.random() * 10 - 5);
+                    
+                    confetti.style.width = `${width}px`;
+                    confetti.style.height = `${height}px`;
+                    confetti.style.left = `${xPos}%`;
+                    confetti.style.transform = `rotate(${rotation}deg)`;
+                    
+                    document.getElementById('confettiContainer').appendChild(confetti);
+                    
+                    // Animate confetti
+                    const duration = Math.random() * 2 + 1;
+                    const endX = xPos + (Math.random() * 40 - 20);
+                    
+                    confetti.style.transition = `all ${duration}s ease-out`;
+                    setTimeout(() => {
+                        confetti.style.bottom = '80vh';
+                        confetti.style.left = `${endX}%`;
+                        confetti.style.transform = `rotate(${rotation + 720}deg)`;
+                        confetti.style.opacity = '0';
+                    }, 10);
+                    
+                    // Remove after animation
+                    setTimeout(() => {
+                        if (confetti.parentNode) {
+                            confetti.remove();
+                        }
+                    }, duration * 1000 + 1000);
+                }, delay);
+            }
+            
+            // Update countdown every second
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }   
+                });
+            });
+        });
+    </script>
+</body>
+</html>
